@@ -1,0 +1,59 @@
+  .products {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  padding: 2%;
+  flex-grow: 1;
+  flex-basis: 16%;
+}
+
+body {
+  background-color: #EEEEEE;
+}
+
+.cont {
+  display: flex;
+  justify-content: center;
+}
+
+.back {
+  background-color: #CBCBCB; 
+  padding: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.change {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+button {
+  margin: 10px;
+}
+
+nav{
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background-color: #B7B89F;
+}
+
+.navbar-link{
+  padding: 10px 40px;
+  text-decoration: none;
+  color: black;
+  text-transform: uppercase;
+}
